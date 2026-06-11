@@ -30,7 +30,7 @@ My background started in marketing and business growth, where I learned that the
 
 ## Portfolio
 
-https://abdalrhmandiaaeldeen-bit.github.io/automation-portfolio/
+https://abdalrhmandiaaeldeen-bit.github.io/uniqx-ai-automation/
 
 The public portfolio explains what each automation does without exposing client names, private workflow exports, credentials, or sensitive business data.
 
@@ -42,7 +42,7 @@ Good automation should give teams time back, not create another tool they have t
 
 ## Links
 
-- Portfolio: https://abdalrhmandiaaeldeen-bit.github.io/automation-portfolio/
+- Portfolio: https://abdalrhmandiaaeldeen-bit.github.io/uniqx-ai-automation/
 - LinkedIn: https://www.linkedin.com/in/abdalrhmandiaa/
 - Facebook: https://www.facebook.com/abdelrhmandiaaAI
 - WhatsApp: https://wa.me/message/2RP4AK5WXXLLE1
