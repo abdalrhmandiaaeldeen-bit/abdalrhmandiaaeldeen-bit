@@ -1,6 +1,6 @@
-# Abdalrhman Diaa
+# Uniqx by Abdalrhman Diaa
 
-**AI Automation Developer | AI Customer Support Agent Builder | n8n Workflow Optimization**
+**AI Automation Developer | Automation Consultant | n8n Workflow Builder**
 
 I build practical AI automation systems that help businesses respond faster, capture qualified leads, reduce manual follow-up, and connect daily tools into reliable workflows.
 
@@ -44,3 +44,5 @@ Good automation should give teams time back, not create another tool they have t
 
 - Portfolio: https://abdalrhmandiaaeldeen-bit.github.io/automation-portfolio/
 - LinkedIn: https://www.linkedin.com/in/abdalrhmandiaa/
+- Facebook: https://www.facebook.com/abdelrhmandiaaAI
+- WhatsApp: https://wa.me/message/2RP4AK5WXXLLE1
